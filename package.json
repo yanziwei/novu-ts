@@ -2,6 +2,7 @@
   "name": "@novu/api",
   "version": "3.17.0",
   "author": "Novu",
+  "license": "MIT",
   "description": "The <Inbox /> infrastructure for modern products",
   "main": "./index.js",
   "sideEffects": false,
